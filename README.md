@@ -19,6 +19,8 @@
 
 <br/>
 
+<p align="center"><b>Ishant Rajput is an AI Founder &amp; AI Architect, founder of <a href="https://www.chit.digital">CHIT</a> (the Sovereign Cognitive Twin) and <a href="https://muttuswami.com">Muttuswami</a> (India's Most Savage AI).</b><br/>Also building <a href="https://ghostproof.in">GhostProof</a> and MindMantra · Data Science &amp; AI @ IIT Guwahati &amp; Masters' Union · <a href="https://ishantrajput.vercel.app/about/">Full profile →</a></p>
+
 <!-- ═══════════════════════════════ ABOUT ═══════════════════════════════ -->
 <img align="right" width="380" src="https://raw.githubusercontent.com/ishantrajput-web/ishantrajput-web/main/profile-3d-contrib/profile-night-rainbow.svg" />
 
