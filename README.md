@@ -12,7 +12,8 @@
 <p align="center">
   <a href="https://github.com/ishantrajput-web?tab=followers"><img src="https://img.shields.io/github/followers/ishantrajput-web?label=FOLLOWERS&style=for-the-badge&color=7c3aed&labelColor=0f0c29&logo=github" /></a>
   <a href="https://github.com/ishantrajput-web?tab=repositories"><img src="https://img.shields.io/github/stars/ishantrajput-web?label=STARS&style=for-the-badge&color=7c3aed&labelColor=0f0c29&logo=starship&logoColor=white" /></a>
-  <a href="https://my-3-d-portfolio-tau.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-3D-7c3aed?style=for-the-badge&labelColor=0f0c29&logo=threedotjs&logoColor=white" /></a>
+  <a href="https://ishantrajput.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-3D-7c3aed?style=for-the-badge&labelColor=0f0c29&logo=threedotjs&logoColor=white" /></a>
+  <a href="https://ishantrajput.vercel.app/Ishant_Rajput_CV.pdf"><img src="https://img.shields.io/badge/RESUME-PDF-a78bfa?style=for-the-badge&labelColor=0f0c29&logo=readdotcv&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=ishantrajput-web&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
 </p>
 
