@@ -5,13 +5,14 @@
 
 <p align="center">
   <a href="https://github.com/ishantrajput-web">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=700&color=A78BFA&center=true&vCenter=true&multiline=false&width=720&height=45&lines=AI+Founder+%E2%80%A2+AI+Architect;Building+GhostProof+%26+MindMantra+%F0%9F%9A%80;Autonomous+AI+agents+%2B+RAG+systems+%F0%9F%A4%96;Shipping+code.+Every.+Single.+Day.+%E2%9A%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=700&color=A78BFA&center=true&vCenter=true&multiline=false&width=720&height=45&lines=AI+Founder+%E2%80%A2+AI+Architect;Building+CHIT%3A+your+Cognitive+Twin+%F0%9F%A7%AC;Muttuswami%3A+1%2C000%2B+organic+users+%F0%9F%94%A5;Autonomous+AI+agents+%2B+RAG+systems+%F0%9F%A4%96;Shipping+code.+Every.+Single.+Day.+%E2%9A%A1" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/ishantrajput-web?tab=followers"><img src="https://img.shields.io/github/followers/ishantrajput-web?label=FOLLOWERS&style=for-the-badge&color=7c3aed&labelColor=0f0c29&logo=github" /></a>
   <a href="https://github.com/ishantrajput-web?tab=repositories"><img src="https://img.shields.io/github/stars/ishantrajput-web?label=STARS&style=for-the-badge&color=7c3aed&labelColor=0f0c29&logo=starship&logoColor=white" /></a>
+  <a href="https://my-3-d-portfolio-tau.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-3D-7c3aed?style=for-the-badge&labelColor=0f0c29&logo=threedotjs&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=ishantrajput-web&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
 </p>
 
@@ -25,18 +26,18 @@
 ```python
 class IshantRajput:
     role      = ["AI Founder", "AI Architect"]
-    building  = ["GhostProof", "MindMantra"]
-    craft     = ["Autonomous AI agents", "RAG systems", "High-retention SaaS"]
+    ventures  = ["CHIT", "Muttuswami", "GhostProof", "MindMantra"]
+    craft     = ["Autonomous agents", "Cognitive twins", "Zero-hallucination RAG"]
     studying  = "B.Sc. (Hons.) Data Science & AI @ IIT Guwahati"
 
     def mission(self):
         return "Turn deep tech into products people can't live without"
 ```
 
-- 🚀 **Founder, [GhostProof](https://ghostproof.in)**: execution OS for founders & teams. Track deep work, build momentum
-- 🧠 **Founder, [MindMantra](https://mindmantra.ai)**: RAG-based emotional-regulation engine on validated medical sources
-- 🤖 Also built **VulnScan** (security scanner) & **RetailMind** (GPT analytics agent)
-- 🎓 Data Science & AI @ IIT Guwahati
+- 🧬 Building **CHIT**: the world's first personal *Cognitive Twin*
+- 🔥 Scaled **Muttuswami** to **1,000+ organic users**
+- 👻 Founder of **GhostProof** · 🧠 Founder of **MindMantra**
+- 💼 Founder's Office @ **Savra Edu** · Tech Consultant @ **Shivansh Construction**
 
 <br clear="right"/>
 
@@ -46,86 +47,90 @@ class IshantRajput:
 <h3 align="center">⚡ Tech Arsenal</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,bash,linux,git,github,githubactions,vercel,vscode&perline=11" />
+  <img src="https://skillicons.dev/icons?i=python,java,mysql,js,react,vercel,git,github,githubactions,vscode&perline=10" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/NIST%20NVD-CVE%20Intel-dc2626?style=for-the-badge&logo=securityscorecard&logoColor=white" />
+  <img src="https://img.shields.io/badge/Generative%20AI-7c3aed?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-412991?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI%20Agents-a78bfa?style=for-the-badge&logo=probot&logoColor=black" />
+  <img src="https://img.shields.io/badge/MCP-0f0c29?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Langflow-4f46e5?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-1f4e79?style=for-the-badge&logo=tableau&logoColor=white" />
 </p>
 
 ---
 
-<!-- ═══════════════════════════════ PROJECTS ═══════════════════════════════ -->
-<h3 align="center">🚀 Featured Builds</h3>
+<!-- ═══════════════════════════════ VENTURES ═══════════════════════════════ -->
+<h3 align="center">🚀 Ventures</h3>
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧬 [CHIT](https://www.chit.digital)
+**Your second self, in every app.** The Sovereign Cognitive Twin.
+
+- 🤖 Operates any website or desktop app **without APIs**
+- ✅ Verifies real-world task completion, near-zero hallucinations
+- 🗣️ Relational cloning of your voice, habits and style
+- 🔒 **100% local-first**: data never leaves the device, **90%** lower AI cost
+
+<img src="https://img.shields.io/badge/Founder%20%26%20Architect-7c3aed?style=flat-square" /> <img src="https://img.shields.io/badge/Agents-0ea5e9?style=flat-square" /> <img src="https://img.shields.io/badge/Local--first-16a34a?style=flat-square" />
+
+</td>
+<td width="50%" valign="top">
+
+### 🔥 [Muttuswami](https://muttuswami.com)
+**India's Most Savage AI.** Culturally native conversational AI with context-aware humor.
+
+- 📈 **1,000+ organic users** via viral, community-led growth
+- 🧠 Production LLM orchestration, memory and safety systems
+- ⚡ Low-latency interactions at scale
+- 🛠️ Product, engineering, growth, brand and monetization end-to-end
+
+<img src="https://img.shields.io/badge/Founder-ef4444?style=flat-square" /> <img src="https://img.shields.io/badge/Consumer%20AI-f59e0b?style=flat-square" /> <img src="https://img.shields.io/badge/LLM-7c3aed?style=flat-square" />
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
 ### 👻 [GhostProof](https://ghostproof.in)
-**Execute. No excuses.** High-accountability SaaS for co-founders and teams.
+**Execute. No excuses.** High-accountability SaaS for co-founders.
 
-- ⏱️ Deep-work tracking & streaks
 - 👥 Proprietary **dual-user sync** logic
-- 📈 Founder score & team momentum
-- 🌍 Built and taken to market end-to-end
+- 🎯 Frictionless, high-retention UX for synced pairs
+- 🏗️ Technical execution and UI/UX strategy led end-to-end
 
-<img src="https://img.shields.io/badge/SaaS-ec4899?style=flat-square" /> <img src="https://img.shields.io/badge/Founder-7c3aed?style=flat-square" /> <img src="https://img.shields.io/badge/GTM-0ea5e9?style=flat-square" />
+<img src="https://img.shields.io/badge/Founder-ec4899?style=flat-square" /> <img src="https://img.shields.io/badge/SaaS-0ea5e9?style=flat-square" />
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 [MindMantra](https://mindmantra.ai)
-**Health-tech AI**: an emotional-regulation engine that people trust.
+### 🧠 MindMantra
+**Health-tech AI**: a RAG emotional-regulation engine people trust.
 
-- 🔎 **RAG** over validated sources (NIMHANS, WHO)
-- 🛡️ Zero-hallucination architecture + crisis detection
-- ⚡ Low-latency retrieval pipeline
 - ⭐ **4.8/5** user trust score in beta
+- 🔎 Zero-hallucination RAG on NIMHANS & WHO data
+- 🛡️ Crisis detection with **100%** guardrail test reliability
 
-<img src="https://img.shields.io/badge/RAG-7c3aed?style=flat-square" /> <img src="https://img.shields.io/badge/Health--Tech-16a34a?style=flat-square" /> <img src="https://img.shields.io/badge/Founder-7c3aed?style=flat-square" />
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ [VulnScan](https://github.com/ishantrajput-web/vulnscan)
-**Network & website vulnerability scanner** — one tool for hosts, ports, services, CVEs, TLS, headers, cookies, exposed files and DNS.
-
-- 📡 Live **browser dashboard** with severity charts
-- 📄 Reports in **Word · PDF · HTML · JSON**
-- 🔎 CVE lookup via **NIST NVD** + offline DB
-- 🔐 Hardened: per-run token, strict CSP, anti DNS-rebinding, audit log
-- 🪶 Runs on Windows, Kali & macOS — **no required deps**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Security-dc2626?style=flat-square&logo=hackthebox&logoColor=white" /> <img src="https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel" /> <img src="https://github.com/ishantrajput-web/vulnscan/actions/workflows/ci.yml/badge.svg" />
-
-</td>
-<td width="50%" valign="top">
-
-### 🛍️ [RetailMind](https://github.com/ishantrajput-web/RetailMind_IshantRajput)
-**AI product-intelligence agent** — ask business questions in plain English, get analyst-grade answers from live data.
-
-- 🧠 **GPT-4o-mini** intent routing (real LLM, no keyword matching)
-- 🧰 6 tools: inventory health, pricing, reviews, restock alerts…
-- 📊 4 live **Plotly** charts + auto **daily briefing**
-- 💬 Full conversation memory
-- 🖤 Apple-inspired frosted-glass UI
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /> <img src="https://img.shields.io/badge/AI%20Agent-7c3aed?style=flat-square" />
+<img src="https://img.shields.io/badge/Founder-16a34a?style=flat-square" /> <img src="https://img.shields.io/badge/RAG-7c3aed?style=flat-square" />
 
 </td>
 </tr>
 </table>
+
+<h3 align="center">💼 Experience & Open Source</h3>
+
+| | | |
+|---|---|---|
+| 🏗️ | **Shivansh Construction** · Product & Technology Consultant | Full digital transformation: workforce platform with attendance verification and real-time expense tracking. A ₹2L engagement |
+| 🎓 | **Savra Edu** · Founder's Office & Business Growth Intern | Built an end-to-end credit management system and drove growth initiatives with the founder |
+| 🛡️ | [**VulnScan**](https://github.com/ishantrajput-web/vulnscan) · open source | Network & website vulnerability scanner with live dashboard and PDF/DOCX reports |
+| 🛍️ | [**RetailMind**](https://github.com/ishantrajput-web/RetailMind_IshantRajput) · open source | GPT-powered product-intelligence agent with 6 analytics tools |
 
 ---
 
