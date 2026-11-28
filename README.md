@@ -110,9 +110,6 @@ class IshantRajput:
   <img src="https://streak-stats.demolab.com?user=ishantrajput-web&theme=tokyonight&hide_border=true&background=0d1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ishantrajput-web&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=7c3aed" />
-</p>
 
 ---
 
