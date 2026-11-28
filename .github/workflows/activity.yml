@@ -1,0 +1,27 @@
+name: Update recent activity
+
+# Roz README ka "Recent Activity" section tere asli GitHub kaam se update karta hai.
+# Commit tabhi hota hai jab kuch naya hua ho — koi fake/khaali commit nahi.
+
+on:
+  schedule:
+    - cron: "30 3 * * *" # daily 09:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update activity section
+        uses: jamesgeorge007/github-activity-readme@master
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          COMMIT_MSG: "docs: update recent activity"
+          MAX_LINES: 6
