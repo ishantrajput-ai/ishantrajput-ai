@@ -7,7 +7,7 @@ import sys
 import urllib.request
 from datetime import datetime
 
-USER = os.environ.get("GH_USER", "ishantrajput-web")
+USER = os.environ.get("GH_USER", "ishantrajput-ai")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 MAX_LINES = int(os.environ.get("MAX_LINES", "6"))
 README = "README.md"

@@ -4,17 +4,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ishantrajput-web">
+  <a href="https://github.com/ishantrajput-ai">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=700&color=A78BFA&center=true&vCenter=true&multiline=false&width=720&height=45&lines=AI+Founder+%E2%80%A2+AI+Architect;Building+CHIT%3A+your+Cognitive+Twin+%F0%9F%A7%AC;Muttuswami%3A+1%2C000%2B+organic+users+%F0%9F%94%A5;Autonomous+AI+agents+%2B+RAG+systems+%F0%9F%A4%96;Shipping+code.+Every.+Single.+Day.+%E2%9A%A1" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ishantrajput-web?tab=followers"><img src="https://img.shields.io/github/followers/ishantrajput-web?label=FOLLOWERS&style=for-the-badge&color=7c3aed&labelColor=0f0c29&logo=github" /></a>
-  <a href="https://github.com/ishantrajput-web?tab=repositories"><img src="https://img.shields.io/github/stars/ishantrajput-web?label=STARS&style=for-the-badge&color=7c3aed&labelColor=0f0c29&logo=starship&logoColor=white" /></a>
+  <a href="https://github.com/ishantrajput-ai?tab=followers"><img src="https://img.shields.io/github/followers/ishantrajput-ai?label=FOLLOWERS&style=for-the-badge&color=7c3aed&labelColor=0f0c29&logo=github" /></a>
+  <a href="https://github.com/ishantrajput-ai?tab=repositories"><img src="https://img.shields.io/github/stars/ishantrajput-ai?label=STARS&style=for-the-badge&color=7c3aed&labelColor=0f0c29&logo=starship&logoColor=white" /></a>
   <a href="https://ishantrajput.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-3D-7c3aed?style=for-the-badge&labelColor=0f0c29&logo=threedotjs&logoColor=white" /></a>
   <a href="https://ishantrajput.vercel.app/Ishant_Rajput_CV.pdf"><img src="https://img.shields.io/badge/RESUME-PDF-a78bfa?style=for-the-badge&labelColor=0f0c29&logo=readdotcv&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=ishantrajput-web&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
+  <img src="https://komarev.com/ghpvc/?username=ishantrajput-ai&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
 </p>
 
 <br/>
@@ -22,7 +22,7 @@
 <p align="center"><b>Ishant Rajput is an AI Founder &amp; AI Architect, founder of <a href="https://www.chit.digital">CHIT</a> (the Sovereign Cognitive Twin) and <a href="https://muttuswami.com">Muttuswami</a> (India's Most Savage AI).</b><br/>Also building <a href="https://ghostproof.in">GhostProof</a> and MindMantra · Data Science &amp; AI @ IIT Guwahati &amp; Masters' Union · <a href="https://ishantrajput.vercel.app/about/">Full profile →</a></p>
 
 <!-- ═══════════════════════════════ ABOUT ═══════════════════════════════ -->
-<img align="right" width="380" src="https://raw.githubusercontent.com/ishantrajput-web/ishantrajput-web/main/profile-3d-contrib/profile-night-rainbow.svg" />
+<img align="right" width="380" src="https://raw.githubusercontent.com/ishantrajput-ai/ishantrajput-ai/main/profile-3d-contrib/profile-night-rainbow.svg" />
 
 ### `$ whoami`
 
@@ -132,8 +132,8 @@ class IshantRajput:
 |---|---|---|
 | 🏗️ | **Shivansh Construction** · Product & Technology Consultant | Full digital transformation: workforce platform with attendance verification and real-time expense tracking. A ₹2L engagement |
 | 🎓 | **Savra Edu** · Founder's Office & Business Growth Intern | Built an end-to-end credit management system and drove growth initiatives with the founder |
-| 🛡️ | [**VulnScan**](https://github.com/ishantrajput-web/vulnscan) · open source | Network & website vulnerability scanner with live dashboard and PDF/DOCX reports |
-| 🛍️ | [**RetailMind**](https://github.com/ishantrajput-web/RetailMind_IshantRajput) · open source | GPT-powered product-intelligence agent with 6 analytics tools |
+| 🛡️ | [**VulnScan**](https://github.com/ishantrajput-ai/vulnscan) · open source | Network & website vulnerability scanner with live dashboard and PDF/DOCX reports |
+| 🛍️ | [**RetailMind**](https://github.com/ishantrajput-ai/RetailMind_IshantRajput) · open source | GPT-powered product-intelligence agent with 6 analytics tools |
 
 ---
 
@@ -141,12 +141,12 @@ class IshantRajput:
 <h3 align="center">📊 Numbers Don't Lie</h3>
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=ishantrajput-web&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=a78bfa&icon_color=7c3aed&ring_color=7c3aed" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishantrajput-web&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&langs_count=6" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=ishantrajput-ai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=a78bfa&icon_color=7c3aed&ring_color=7c3aed" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishantrajput-ai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&langs_count=6" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ishantrajput-web&theme=tokyonight&hide_border=true&background=0d1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" />
+  <img src="https://streak-stats.demolab.com?user=ishantrajput-ai&theme=tokyonight&hide_border=true&background=0d1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" />
 </p>
 
 
@@ -157,8 +157,8 @@ class IshantRajput:
 
 <!--START_SECTION:activity-->
 1. 🍴 Forked [morluto/rea](https://github.com/morluto/rea) <sub>· 18 Nov 2026</sub>
-2. 🔨 Pushed 4 commits to [vulnscan](https://github.com/ishantrajput-web/vulnscan) <sub>· 13 Nov 2026</sub>
-3. 🔨 Pushed 1 commit to [vulnscan](https://github.com/ishantrajput-web/vulnscan) <sub>· 01 Nov 2026</sub>
+2. 🔨 Pushed 4 commits to [vulnscan](https://github.com/ishantrajput-ai/vulnscan) <sub>· 13 Nov 2026</sub>
+3. 🔨 Pushed 1 commit to [vulnscan](https://github.com/ishantrajput-ai/vulnscan) <sub>· 01 Nov 2026</sub>
 <!--END_SECTION:activity-->
 
 ---
@@ -168,9 +168,9 @@ class IshantRajput:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ishantrajput-web/ishantrajput-web/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ishantrajput-web/ishantrajput-web/output/github-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/ishantrajput-web/ishantrajput-web/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ishantrajput-ai/ishantrajput-ai/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ishantrajput-ai/ishantrajput-ai/output/github-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/ishantrajput-ai/ishantrajput-ai/output/github-snake-dark.svg" />
   </picture>
 </p>
 
