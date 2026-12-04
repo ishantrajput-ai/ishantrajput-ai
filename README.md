@@ -156,12 +156,12 @@ class IshantRajput:
 <h3 align="center">⚡ Live Activity Feed</h3>
 
 <!--START_SECTION:activity-->
-1. 🔀 Merged PR [#1](None) in [vulnscan](https://github.com/ishantrajput-ai/vulnscan) <sub>· 02 Dec 2026</sub>
-2. 🔀 Merged PR [#2](None) in [vulnscan](https://github.com/ishantrajput-ai/vulnscan) <sub>· 02 Dec 2026</sub>
-3. 🔀 Merged PR [#3](None) in [vulnscan](https://github.com/ishantrajput-ai/vulnscan) <sub>· 02 Dec 2026</sub>
-4. 🔀 Opened PR [#3](None) in [vulnscan](https://github.com/ishantrajput-ai/vulnscan) <sub>· 02 Dec 2026</sub>
-5. 🔀 Opened PR [#2](None) in [vulnscan](https://github.com/ishantrajput-ai/vulnscan) <sub>· 02 Dec 2026</sub>
-6. 🔀 Opened PR [#1](None) in [vulnscan](https://github.com/ishantrajput-ai/vulnscan) <sub>· 02 Dec 2026</sub>
+1. 🔨 Pushed 1 commit to [vulnscan](https://github.com/ishantrajput-ai/vulnscan) <sub>· 02 Dec 2026</sub>
+2. 🔨 Pushed 1 commit to [lordstar-rty](https://github.com/ishantrajput-ai/lordstar-rty) <sub>· 02 Dec 2026</sub>
+3. 🔨 Pushed 1 commit to [vulnscan](https://github.com/ishantrajput-ai/vulnscan) <sub>· 02 Dec 2026</sub>
+4. 🔨 Pushed 7 commits to [lordstar-rty](https://github.com/ishantrajput-ai/lordstar-rty) <sub>· 02 Dec 2026</sub>
+5. 🔀 Merged PR [#1](None) in [vulnscan](https://github.com/ishantrajput-ai/vulnscan) <sub>· 02 Dec 2026</sub>
+6. 🔀 Merged PR [#2](None) in [vulnscan](https://github.com/ishantrajput-ai/vulnscan) <sub>· 02 Dec 2026</sub>
 <!--END_SECTION:activity-->
 
 ---
